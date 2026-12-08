@@ -25,3 +25,4 @@ dist-ssr
 
 vault/
 test-results/
+.env.production
